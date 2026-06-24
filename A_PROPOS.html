@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang='en'>
+<head>
+    <meta charset='utf-8'>
+    <meta name='viewport' content='width=device-width, initial-scale=1'>
+    <title>a prospos</title>
+    <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital@1&display=swap" rel="stylesheet">
+    <link rel='stylesheet' href='main.css'>
+<style class="text/css">
+    .entete{
+    display:flex;
+
+    align-items:center;
+
+    gap:37%;
+}
+     .log {
+    font-family: 'Bodoni Moda', serif;
+    font-style: italic;
+    font-size: 50px;
+    letter-spacing: 2px;
+    margin-bottom: 2px;
+    margin-top: 0px;
+    margin: 0;
+  }
+body{
+    background: linear-gradient(to bottom,#ffffff,#f2e9dd);
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    padding: 0;
+}
+.search{
+    display:flex;
+    align-items:center;
+    gap:5px;
+}
+
+.search input{
+    padding:8px;
+    border:1px solid #ccc;
+    border-radius:20px;
+    outline:none;
+    width:200px;
+}
+
+.search button{
+    padding:8px 12px;
+    border:none;
+    border-radius:50%;
+    background:#c0a060;
+    color:white;
+    cursor:pointer;
+}
+nav{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background:gold;
+    padding: 10px 20px;
+}
+.logo{
+    color: white;
+    font-size: 25px;
+    font-weight: bold;
+    text-decoration: none;
+     display: flex;
+      margin-bottom: 2px;
+    margin-top: 0px;
+    margin: 0;
+}
+.menu{
+    display: flex;
+    width: 100%;
+    list-style: none;
+    justify-content: space-evenly;
+    align-items: center;
+    padding: 0;
+    margin: 0;
+}
+.menu a{
+    color: white;
+    text-decoration: none;
+    font-size: 18px;
+}
+.menu a:hover{
+    color: black;
+}
+footer{
+    background:gold;
+    color:darkblue;
+    padding:40px 20px 10px;
+    margin-top:50px;
+}
+
+.footer-container{
+    max-width:1200px;
+    margin:auto;
+}
+
+.footer-top{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    flex-wrap:wrap;
+    gap:20px;
+}
+
+.footer-top h2{
+    font-size:28px;
+}
+
+.socials{
+    display:flex;
+    gap:10px;
+}
+p{
+    background-color:transparent;
+    width: 75%;
+    list-style: none;
+    justify-content: space-evenly;
+    align-items: center;
+    padding: 0;
+    margin: 0;
+    color: transparent 50%;
+}
+.toi{
+    background-color:transparent;
+    width: 75%;
+    list-style: none;
+    justify-content: space-evenly;
+    align-items: center;
+    padding: 0;
+    margin: 0;
+    color: transparent 50%;
+}
+.socials a{
+    width:35px;
+    height:35px;
+    background:#1c2547;
+    color:white;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    border-radius:50%;
+    text-decoration:none;
+    transition:0.3s;
+}
+
+.socials a:hover{
+    background:#3a86ff;
+}
+
+hr{
+    border:none;
+    height:1px;
+    background:white;
+    margin:25px 0;
+}
+
+.footer-content{
+    display:flex;
+    justify-content:space-between;
+    flex-wrap:wrap;
+    gap:30px;
+}
+
+.footer-section{
+    min-width:200px;
+    flex:1;
+}
+
+.footer-section h3{
+    margin-bottom:15px;
+    font-size:18px;
+}
+
+.footer-section a{
+    display:block;
+    color:darkblue;
+    text-decoration:none;
+    margin-bottom:10px;
+    transition:0.3s;
+}
+
+.footer-section a:hover{
+    color:darkblue;
+    padding-left:5px;
+}
+
+.footer-section input{
+    width:100%;
+    padding:10px;
+    border:none;
+    border-radius:5px;
+    margin-bottom:10px;
+}
+
+.footer-section button{
+    width:100%;
+    padding:10px;
+    border:none;
+    background:#3a86ff;
+    color:white;
+    border-radius:5px;
+    cursor:pointer;
+}
+
+.footer-section button:hover{
+    background:#2563eb;
+}
+
+.footer-bottom{
+    text-align:center;
+    margin-top:30px;
+    border-top:1px solid white;
+    padding-top:15px;
+    color:darkblue;
+}
+
+/* RESPONSIVE */
+
+@media(max-width:768px){
+
+    .footer-top{
+        flex-direction:column;
+        text-align:center;
+    }
+
+    .footer-content{
+        flex-direction:column;
+    }
+
+}
+
+    </style>
+</head>
+<body>
+    <header>
+        <div class="entete">
+        <div class="logo"><img src="photo_2026-05-14_19-56-17.jpg" alt="Mon site" width="70" height="50"></div>
+      <h1 class="log">Dear</h1>
+      </div>
+        <nav>
+            <div class="search">
+    <input type="text" placeholder="Rechercher un produit...">
+    <button>🔍</button>
+</div>
+            <ul class="menu">
+                <li><a href='index.html'>Accueill</a></li>
+                <li><a href='A_PROPOS.html'>A propos</a></li>
+                <li><a href='contact.html'>Contact</a></li>
+                <li><a href='mon_compte.html'>Mon compte</a></li>
+                <li><a href='mes_commande.html'>Mes commande</a></li>
+            </ul>
+        </nav> 
+    </header>
+    <main>
+        <center>
+            <h1><u>A propos de Dear</u></h1><br><br><br>
+        <u><h2>Qu'est ce que Dear?</h2></u>
+<p>Dear est une entreprise precisement situer en cote d'ivoire ayant pour principale concurrent JUMIA. L'entreprise c'est installer dans les années 1987 a yamoussokro et depuis lors,n'a pas arreter de prosperer et d'aller de l'avant.
+    elle propose la vente de nomreux article telle que les article de ouche ou,ceux d'entretien du corps.Elle est a disposition de tous les clients et est tres priser sur le marcher ivoirien 
+</p>
+<u><h2>Ou puis je vous trouver?</h2></u>
+<p>nous sommes partous sur le territoire ivoirien mais;nous situons plus precisement a yamoussoukrou;apres la basilique.
+    nous disposons aussi de plusieurs centre de livraison en cote d'ivoire et nous sommes en partenariat avec le service MOLO MOLO paye.
+</p>
+<u><h2>comment y travailler et comment y etre employe</h2></u>
+<p>pour travailler chez Dear,veuiller remplir d'abord ces conditions:<ul class="toi">
+    <li><p>etre agé de plus de 18 ans a l'année en vigueur</p></li>
+    <li><p>etre 100% ivoirien</p></li>
+     <li><p>ne pas avoir de casier judiciaire</p></li>
+      <li><p>etre titulaire d'au moins le BACCALAUREAT</p></li>
+       <li><p>avoir plus de 5 ans d'experience en hotellerie</p></li>
+        <li><p>etre jovialle</p></li>
+</ul></p>
+<p>nous ne sommes pas chers et misons tous sur la qualité des produits et la satisfaction de nos client.Alors;
+    si vous avez de l'argent et êtes desireux de commander un produit;nous vous prions de bien vouloir passer par le biais de notre site
+</p>
+    <u><h2>qu'elles sont les avantages de passer notre commande chez Dear?</h2></u>
+<p>les avantages de passer sa commande sur le site Dear sont multiples. on peut ainsi citer de:
+    <ul class="toi">
+        <li><p>livraison rapide et precise des different colis commander par les client</p></li>
+        <li><p>un personnel formé,jovialle,et tres acceuillant</p></li>
+        <li><p>des articles moins chers</p></li>
+        <li><p>des articles de qualités</p></li>
+    </ul>
+</p>
+</center>
+    </main>
+    
+    <footer>
+    <div class="footer-container">
+
+        <div class="footer-top">
+            <h2>Dear</h2>
+
+            <div class="socials">
+                <a href="#">F</a>
+                <a href="#">T</a>
+                <a href="#">I</a>
+                <a href="#">Y</a>
+            </div>
+        </div>
+
+        <hr>
+
+        <div class="footer-content">
+
+            <div class="footer-section">
+                <h3>Compagnie</h3>
+                <a href="#">Home</a>
+                <a href="#">Contact</a>
+                <a href="#">About</a>
+                <a href="#">Services</a>
+            </div>
+
+            <div class="footer-section">
+                <h3>Services</h3>
+                <a href="#">Web Design</a>
+                <a href="#">Apps</a>
+                <a href="#">Marketing</a>
+            </div>
+
+            <div class="footer-section">
+                <h3>compte</h3>
+                <a href="#">Profile</a>
+                <a href="#">Login</a>
+                <a href="#">Settings</a>
+            </div>
+
+            <div class="footer-section">
+                <h3>abonnement</h3>
+
+                <input type="email" placeholder="Votre email">
+
+                <button>S'abonner</button>
+            </div>
+
+        </div>
+
+        <div class="footer-bottom">
+            <p>&copy;2026 Dear Shop - Tous droits réservés</p>
+        </div>
+
+    </div>
+</footer>
+</body>
+</html>

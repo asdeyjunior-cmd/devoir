@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang='fr'>
+<head>
+    <meta charset='utf-8'>
+    <meta name='viewport' content='width=device-width, initial-scale=1'>
+    <title>acceuill</title>
+    <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital@1&display=swap" rel="stylesheet">
+    <link rel='stylesheet' href='main.css'>
+     <style class="text/css">
+         .log {
+    font-family: 'Bodoni Moda', serif;
+    font-style: italic;
+    font-size: 50px;
+    letter-spacing: 2px;
+    margin-bottom: 2px;
+    margin-top: 0px;
+    margin: 0;
+  }
+  .entete{
+    display:flex;
+
+    align-items:center;
+
+    gap:37%;
+}
+body{
+    background: linear-gradient(to bottom,#ffffff,#f2e9dd);
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+}
+.search{
+    display:flex;
+    align-items:center;
+    gap:5px;
+}
+
+.search input{
+    padding:8px;
+    border:1px solid #ccc;
+    border-radius:20px;
+    outline:none;
+    width:200px;
+}
+
+.search button{
+    padding:8px 12px;
+    border:none;
+    border-radius:50%;
+    background:#c0a060;
+    color:white;
+    cursor:pointer;
+}
+nav{
+   display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background:gold;
+    padding: 10px 20px;
+}
+.logo{
+    color: white;
+    font-size: 25px;
+    font-weight: bold;
+    text-decoration: none;
+}
+.menu{
+    display: flex;
+    width: 100%;
+    list-style: none;
+    justify-content: space-evenly;
+    align-items: center;
+    padding: 0;
+    margin: 0;
+}
+.menu a{
+    color: white;
+    text-decoration: none;
+    font-size: 18px;
+}
+.menu a:hover{
+    color: black;
+}
+main{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 30px;
+    justify-content: center;
+}
+article{
+    background-color: gold;
+    width: 250px;
+    padding: 20px;
+    border: 1px solid lightgray;
+    text-align: center;
+}
+footer{
+    background:gold;
+    color:darkblue;
+    padding:40px 20px 10px;
+    margin-top:50px;
+}
+
+.footer-container{
+    max-width:1200px;
+    margin:auto;
+}
+
+.footer-top{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    flex-wrap:wrap;
+    gap:20px;
+}
+
+.footer-top h2{
+    font-size:28px;
+}
+
+.socials{
+    display:flex;
+    gap:10px;
+}
+
+.socials a{
+    width:35px;
+    height:35px;
+    background:#1c2547;
+    color:white;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    border-radius:50%;
+    text-decoration:none;
+    transition:0.3s;
+}
+
+.socials a:hover{
+    background:#3a86ff;
+}
+
+hr{
+    border:none;
+    height:1px;
+    background:white;
+    margin:25px 0;
+}
+
+.footer-content{
+    display:flex;
+    justify-content:space-between;
+    flex-wrap:wrap;
+    gap:30px;
+}
+
+.footer-section{
+    min-width:200px;
+    flex:1;
+}
+
+.footer-section h3{
+    margin-bottom:15px;
+    font-size:18px;
+}
+
+.footer-section a{
+    display:block;
+    color:darkblue;
+    text-decoration:none;
+    margin-bottom:10px;
+    transition:0.3s;
+}
+
+.footer-section a:hover{
+    color:darkblue;
+    padding-left:5px;
+}
+
+.footer-section input{
+    width:100%;
+    padding:10px;
+    border:none;
+    border-radius:5px;
+    margin-bottom:10px;
+}
+
+.footer-section button{
+    width:100%;
+    padding:10px;
+    border:none;
+    background:#3a86ff;
+    color:white;
+    border-radius:5px;
+    cursor:pointer;
+}
+
+.footer-section button:hover{
+    background:#2563eb;
+}
+
+.footer-bottom{
+    text-align:center;
+    margin-top:30px;
+    border-top:1px solid white;
+    padding-top:15px;
+    color:darkblue;
+}
+
+/* RESPONSIVE */
+
+@media(max-width:768px){
+
+    .footer-top{
+        flex-direction:column;
+        text-align:center;
+    }
+
+    .footer-content{
+        flex-direction:column;
+    }
+
+}
+    </style>
+</head>
+<body>
+    <header>
+        <div class="entete">
+        <div class="logo"><img src="photo_2026-05-14_19-56-17.jpg" alt="Mon site" width="70" height="50"></div>
+        <h1 class="log">Dear</h1>
+        </div>
+        <nav>
+            <div class="search">
+    <input type="text" placeholder="Rechercher un produit...">
+    <button>🔍</button>
+</div>
+            <ul class="menu">
+                <li><a href='index.html'>Accueill</a></li>
+                <li><a href='A_PROPOS.html'>A propos</a></li>
+                <li><a href='contact.html'>Contact</a></li>
+                <li><a href='mon_compte.html'>Mon compte</a></li>
+                <li><a href='mes_commande.html'>Mes commande</a></li>
+            </ul>
+        </nav> 
+        <h1>les articles en tandence:</h1><br><br><br>
+
+    </header>
+    <main>
+        <center>
+            <form action="">
+                <input type="text" placeholder="votre nom d'utilisateur"><br><br>
+                <input type="password" placeholder="votre mot de passe"><br><br>
+                <button class="connexion" onclick="connexion">se connecter</button>
+            </form>
+        </center>
+    </main>
+    <footer>
+    <div class="footer-container">
+
+        <div class="footer-top">
+            <h2>Dear</h2>
+
+            <div class="socials">
+                <a href="#">F</a>
+                <a href="#">T</a>
+                <a href="#">I</a>
+                <a href="#">Y</a>
+            </div>
+        </div>
+
+        <hr>
+
+        <div class="footer-content">
+
+            <div class="footer-section">
+                <h3>Compagnie</h3>
+                <a href="#">Home</a>
+                <a href="#">Contact</a>
+                <a href="#">About</a>
+                <a href="#">Services</a>
+            </div>
+
+            <div class="footer-section">
+                <h3>Services</h3>
+                <a href="#">Web Design</a>
+                <a href="#">Apps</a>
+                <a href="#">Marketing</a>
+            </div>
+
+            <div class="footer-section">
+                <h3>compte</h3>
+                <a href="#">Profile</a>
+                <a href="#">Login</a>
+                <a href="#">Settings</a>
+            </div>
+
+            <div class="footer-section">
+                <h3>abonnement</h3>
+
+                <input type="email" placeholder="Votre email">
+
+                <button>S'abonner</button>
+            </div>
+
+        </div>
+
+        <div class="footer-bottom">
+            <p>&copy;2026 Dear Shop - Tous droits réservés</p>
+        </div>
+
+    </div>
+</footer>
+    
+</body>
+</html>
